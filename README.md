@@ -1,42 +1,39 @@
 # Genesis-algebra (umbrella)
 
-This repository provides the **umbrella overview** and **dual whitepaper** for the algebra layer of the **Genesis v2 project**.  
+![Status](https://img.shields.io/badge/status-Developer%20Preview-orange)
+![Stability](https://img.shields.io/badge/stability-Not%20Production%20Ready-red)
+![Version](https://img.shields.io/badge/version-v0.1-blue)
+![License](https://img.shields.io/badge/license-MIT-informational)
+
+⚠️ **Developer Preview — Not Production Ready**
+
+This repository provides the **umbrella overview** and **dual whitepaper** for the algebra layer of the **Genesis v2** project.  
 It connects the two algebraic components:
-
-- [GGA — Genesis General Algebra](https://github.com/drazenco/GGA)  
-- [GAA — Genesis Agent Algebra](https://github.com/drazenco/GAA)  
-
----
-
-## 📌 Context — Genesis v2
-
-Genesis v2 is an open framework for **AI-native memory**, designed to be:
-- Deterministic  
-- Auditable  
-- Privacy-first (consent by design)  
-- Compatible with regulation (GDPR / AI Act)  
-
-It consists of four cooperating layers:
-- **L — Language (GMQL):** declarative memory query language (“SQL for memory”)  
-- **E — Engine (LifeDB):** execution kernel (drivers for SQL/NoSQL/vector backends)  
-- **R — Rosetta:** consent, privacy, and policy enforcement  
-- **D — Drivers:** connectors for storage backends  
-
-On top of this kernel, **algebra modules** formalize operations:
-
-- **GGA** = the general memory calculus (STORE, FORGET, CONSENT, SNAPSHOT, LOG).  
-- **GAA** = the specialization for AI agents (adds RECALL, SUMMARY, CHECK, PIPE, PAR, SET, GET, and closed-loop Γ).  
+- [**GGA — Genesis General Algebra**](https://github.com/drazenco/GGA)  
+- [**GAA — Genesis Agent Algebra**](https://github.com/drazenco/GAA)
 
 ---
 
-## 📑 What’s in this repo
+## Context — Genesis v2
+Genesis v2 is an open framework for **AI-native memory** (deterministic, auditable, privacy-first; GDPR/AI Act-friendly).  
+Kernel layers: **GMQL (Language)**, **LifeDB (Engine)**, **Rosetta (Privacy/Consent)**, **Drivers**.  
+Algebra layer:
+- **GGA** = general memory calculus (STORE, FORGET, CONSENT, SNAPSHOT, LOG)  
+- **GAA** = agent specialization (adds RECALL, SUMMARY, CHECK, PIPE, PAR, SET, GET, closed-loop Γ)
 
-- **[WHITEPAPER_v0_1.md](./WHITEPAPER_v0_1.md)** — dual whitepaper (v0.1 public draft)  
-  - Part I: GGA (general algebra)  
-  - Part II: GAA (agent algebra)  
-  - Comparison table and ASCII diagrams  
-- Overview of the relationship between [Genesis-v2](https://github.com/drazenco/Genesis-v2), GGA, and GAA  
-- Links to the dedicated repos:  
+---
+
+## Repository contents
+- [`WHITEPAPER_v0_1.md`](./WHITEPAPER_v0_1.md) — dual overview (GGA + GAA)  
+- Links:
+  - [Genesis-v2 (main)](https://github.com/drazenco/Genesis-v2)
+  - [GGA](https://github.com/drazenco/GGA)
+  - [GAA](https://github.com/drazenco/GAA)
+
+## Status
+- **Version:** v0.1 (public draft)  
+- **License:** MIT
+s:  
   - [Genesis-v2](https://github.com/drazenco/Genesis-v2) — main project  
   - [GGA](https://github.com/drazenco/GGA) — general algebra module  
   - [GAA](https://github.com/drazenco/GAA) — agent algebra module  
